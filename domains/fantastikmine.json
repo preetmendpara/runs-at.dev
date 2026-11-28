@@ -7,10 +7,5 @@
   "records": {
     "CNAME": "3ea12a4a-9935-4bf0-b279-e296727a1f16.shield.neoprotect.ovh"
   },
-  "country": "UA",
-  "subdomains": {
-    "www": {
-      "CNAME": "5a7cf5df1aa717e2.vercel-dns-017.com"
-    }
-  }
+  "country": "UA"
 }
