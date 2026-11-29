@@ -4,6 +4,8 @@
     "github": "inalaxy"
   },
   "claimedAt": "2026-11-29T08:16:34.741Z",
-  "records": {},
+  "records": {
+    "CNAME": "inalaxy.github.io"
+  },
   "country": "UZ"
 }
