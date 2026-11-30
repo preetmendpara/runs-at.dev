@@ -10,6 +10,9 @@
   "country": "KH",
   "subdomains": {
     "mail": {
+      "TXT": [
+        "forward-email=marcelo:digitaligamesml@gmail.com"
+      ],
       "MX": [
         {
           "priority": 10,
@@ -19,10 +22,10 @@
           "priority": 20,
           "value": "mx2.forwardemail.net"
         }
-      ],
-      "TXT": [
-        "forward-email=marcelo:digitaligamesml@gmail.com"
       ]
+    },
+    "cv": {
+      "CNAME": "marcelo-cv.pages.dev"
     }
   }
 }
