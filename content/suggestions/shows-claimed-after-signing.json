@@ -1,0 +1,43 @@
+{
+  "status": "suggested",
+  "createdAt": "2026-11-30T19:10:25.062Z",
+  "title": "Nav shows Claimed after signing in",
+  "summary": "Covers Fix: nav shows Claimed after signing in (#63), merged into the registry.",
+  "why": "Ships a change readers of the registry would notice. Worth documenting so users discover it and search engines can index it.",
+  "prs": [
+    {
+      "number": 63,
+      "title": "Fix: nav shows Claimed after signing in",
+      "url": "https://github.com/preetmendpara/runs-at.dev/pull/63"
+    }
+  ],
+  "category": "fix",
+  "tags": [
+    "Bug fix",
+    "shows"
+  ],
+  "outline": [
+    "What changed (one paragraph, plain language)",
+    "Why it matters for people with a name.runs-at.dev name",
+    "How it works (mention: app/components/nav-links.jsx, public/claim-map.svg)",
+    "How to use it (link the relevant guide or the manage page)",
+    "What is next"
+  ],
+  "keyPoints": [
+    "nav shows Claimed after signing in"
+  ],
+  "links": [
+    {
+      "label": "PR #63: Fix: nav shows Claimed after signing in",
+      "url": "https://github.com/preetmendpara/runs-at.dev/pull/63"
+    }
+  ],
+  "seo": {
+    "title": "Nav shows Claimed after signing in · runs-at.dev",
+    "metaDescription": "Covers Fix: nav shows Claimed after signing in (#63), merged into the registry."
+  },
+  "coveredPrs": [
+    63
+  ],
+  "suggestedSlugBase": "shows-claimed-after-signing"
+}

@@ -1,0 +1,43 @@
+{
+  "status": "suggested",
+  "createdAt": "2026-11-30T19:10:25.061Z",
+  "title": "Fix admin page title",
+  "summary": "Covers Fix admin page title (#65), merged into the registry.",
+  "why": "Ships a change readers of the registry would notice. Worth documenting so users discover it and search engines can index it.",
+  "prs": [
+    {
+      "number": 65,
+      "title": "Fix admin page title",
+      "url": "https://github.com/preetmendpara/runs-at.dev/pull/65"
+    }
+  ],
+  "category": "fix",
+  "tags": [
+    "Bug fix",
+    "admin"
+  ],
+  "outline": [
+    "What changed (one paragraph, plain language)",
+    "Why it matters for people with a name.runs-at.dev name",
+    "How it works (mention: app/admin/page.jsx)",
+    "How to use it (link the relevant guide or the manage page)",
+    "What is next"
+  ],
+  "keyPoints": [
+    "Fix admin page title"
+  ],
+  "links": [
+    {
+      "label": "PR #65: Fix admin page title",
+      "url": "https://github.com/preetmendpara/runs-at.dev/pull/65"
+    }
+  ],
+  "seo": {
+    "title": "Fix admin page title · runs-at.dev",
+    "metaDescription": "Covers Fix admin page title (#65), merged into the registry."
+  },
+  "coveredPrs": [
+    65
+  ],
+  "suggestedSlugBase": "admin-page-title"
+}
