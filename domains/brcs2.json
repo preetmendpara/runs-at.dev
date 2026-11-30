@@ -4,6 +4,8 @@
     "github": "Subzc"
   },
   "claimedAt": "2026-11-30T21:48:28.739Z",
-  "records": {},
+  "records": {
+    "CNAME": "subzc.github.io"
+  },
   "country": "BR"
 }
