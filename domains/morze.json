@@ -4,6 +4,20 @@
     "github": "Matvey342"
   },
   "claimedAt": "2026-11-30T17:09:03.689Z",
-  "records": {},
-  "country": "KR"
+  "records": {
+    "CNAME": "custom-domains.chatgpt.site"
+  },
+  "country": "KR",
+  "subdomains": {
+    "_openai-site-verification": {
+      "TXT": [
+        "openai-site-verification=QXj5DcWP1J1NMlfO2wqV69qsAtzoXQvm_yfETVEGlO8"
+      ]
+    },
+    "_cf-custom-hostname": {
+      "TXT": [
+        "eb98cacd-dd68-4381-aeed-049d56ab1fcf"
+      ]
+    }
+  }
 }
