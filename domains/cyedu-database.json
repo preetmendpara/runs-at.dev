@@ -5,5 +5,10 @@
   },
   "claimedAt": "2026-12-01T11:36:44.477Z",
   "records": {},
-  "country": "KE"
+  "country": "KE",
+  "subdomains": {
+    "cyedu-database": {
+      "CNAME": "cyeducation-database.pages.dev"
+    }
+  }
 }
