@@ -4,6 +4,8 @@
     "github": "syyyco"
   },
   "claimedAt": "2026-12-01T03:54:54.204Z",
-  "records": {},
+  "records": {
+    "CNAME": "syyyco.github.io"
+  },
   "country": "SG"
 }
