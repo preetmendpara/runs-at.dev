@@ -4,6 +4,10 @@
     "github": "Crone720"
   },
   "claimedAt": "2026-12-01T16:39:43.276Z",
-  "records": {},
+  "records": {
+    "A": [
+      "2.27.14.13"
+    ]
+  },
   "country": "NL"
 }
