@@ -5,5 +5,8 @@
   },
   "claimedAt": "2026-12-02T02:22:17.653Z",
   "records": {},
-  "country": "JP"
+  "country": "JP",
+  "profile": {
+    "name": "ShiDai"
+  }
 }
