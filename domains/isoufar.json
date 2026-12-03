@@ -4,6 +4,20 @@
     "github": "dokanushop-del"
   },
   "claimedAt": "2026-12-03T22:32:21.854Z",
-  "records": {},
-  "country": "MA"
+  "records": {
+    "CNAME": "custom-domains.chatgpt.site"
+  },
+  "country": "MA",
+  "subdomains": {
+    "_openai-site-verification": {
+      "TXT": [
+        "openai-site-verification=ciiz-L75IEURez5Rcuw_eNQgwaAXjfKFOR-yI5yUSUs"
+      ]
+    },
+    "_cf-custom-hostname": {
+      "TXT": [
+        "039acd38-104c-4327-8d9c-5e14b937cdc8"
+      ]
+    }
+  }
 }
