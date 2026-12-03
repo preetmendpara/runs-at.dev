@@ -4,16 +4,15 @@
     "github": "waqartufail"
   },
   "claimedAt": "2026-12-03T20:04:07.601Z",
-  "records": {},
+  "records": {
+    "CNAME": "storeengine-dev-web.pages.dev"
+  },
   "country": "PK",
   "subdomains": {
     "_storeengine": {
       "TXT": [
         "63960b98-a06d-4a3c-877d-0e84a3cfbef7"
       ]
-    },
-    "dns-only": {
-      "CNAME": "storeengine-dev-web.pages.dev"
     }
   }
 }
