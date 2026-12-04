@@ -5,5 +5,12 @@
   },
   "claimedAt": "2026-12-04T12:46:59.895Z",
   "records": {},
-  "country": "NG"
+  "country": "NG",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=ichoku-ai.runs-at.dev,950cf5927f1829799a10"
+      ]
+    }
+  }
 }
