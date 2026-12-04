@@ -4,6 +4,8 @@
     "github": "A4YT"
   },
   "claimedAt": "2026-12-03T14:51:58.985Z",
-  "records": {},
+  "records": {
+    "CNAME": "3598ad6d8bcef8e3.vercel-dns-017.com"
+  },
   "country": "IN"
 }
