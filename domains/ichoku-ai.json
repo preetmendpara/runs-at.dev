@@ -4,7 +4,9 @@
     "github": "Mrwaxy53"
   },
   "claimedAt": "2026-12-04T12:46:59.895Z",
-  "records": {},
+  "records": {
+    "CNAME": "9455b1cd00ad6dd4a0.vercel-dns-017.com"
+  },
   "country": "NG",
   "subdomains": {
     "_vercel": {
