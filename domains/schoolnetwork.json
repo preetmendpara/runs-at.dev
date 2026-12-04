@@ -4,12 +4,11 @@
     "github": "SmaranDhamal"
   },
   "claimedAt": "2026-12-04T15:22:37.363Z",
-  "records": {},
+  "records": {
+    "CNAME": "7bce3b9fd7cd41ab.vercel-dns-017.com"
+  },
   "country": "IN",
   "subdomains": {
-    "schoolnetwork": {
-      "CNAME": "7bce3b9fd7cd41ab.vercel-dns-017.com"
-    },
     "_vercel": {
       "TXT": [
         "vc-domain-verify=runs-at.dev,f902aff5fbacdec1db06"
