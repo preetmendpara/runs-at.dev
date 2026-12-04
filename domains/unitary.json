@@ -4,11 +4,8 @@
     "github": "jjkay123-ctrl"
   },
   "claimedAt": "2026-12-04T09:32:19.765Z",
-  "records": {},
-  "country": "KE",
-  "subdomains": {
-    "unitary": {
-      "CNAME": "jjkay123-ctrl.github.io"
-    }
-  }
+  "records": {
+    "CNAME": "jjkay123-ctrl.github.io"
+  },
+  "country": "KE"
 }
