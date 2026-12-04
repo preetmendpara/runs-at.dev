@@ -9,8 +9,11 @@
   "subdomains": {
     "_vercel": {
       "TXT": [
-        "vc-domain-verify=runs-at.dev,f902aff5fbacdec1db06"
+        "vc-domain-verify=schoolnetwork.runs-at.dev,1931be2d632bb7f7428a"
       ]
+    },
+    "schoolnetwork": {
+      "CNAME": "7bce3b9fd7cd41ab.vercel-dns-017.com"
     }
   }
 }
