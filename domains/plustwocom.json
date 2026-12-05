@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "3598ad6d8bcef8e3.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=plustwocom.runs-at.dev,15bbd71634d477d4aaf6"
-      ]
-    }
-  }
+  "country": "IN"
 }

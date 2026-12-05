@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "c005bec2f637393d.vercel-dns-017.com"
   },
-  "country": "DE",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=deepseek-api.runs-at.dev,6d2c2fc77c51a8af676f"
-      ]
-    }
-  }
+  "country": "DE"
 }
