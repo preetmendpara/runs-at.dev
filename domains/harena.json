@@ -11,7 +11,7 @@
   "subdomains": {
     "_vercel": {
       "TXT": [
-        "vc-domain-verify=harena.runs-at.dev,497341822cca62dc9d9d01"
+        "vc-domain-verify=harena.runs-at.dev,497341822cca62dc9d01"
       ]
     }
   }
