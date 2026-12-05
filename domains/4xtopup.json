@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "tushargamer525-cyber.github.io"
   },
-  "country": "BD"
+  "country": "BD",
+  "subdomains": {
+    "_github-pages-challenge-tushargamer525": {
+      "TXT": [
+        "c22d4989c790908ab4735d31437162"
+      ]
+    }
+  }
 }
