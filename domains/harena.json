@@ -4,6 +4,15 @@
     "github": "miasaatrany-web"
   },
   "claimedAt": "2026-12-05T20:08:39.091Z",
-  "records": {},
-  "country": "MG"
+  "records": {
+    "CNAME": "4d7c74517f79373e.vercel-dns-017.com"
+  },
+  "country": "MG",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=harena.runs-at.dev,497341822cca62dc9d9d01"
+      ]
+    }
+  }
 }
