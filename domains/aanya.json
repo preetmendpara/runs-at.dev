@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "cca04f5c8607b6dc.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=aanya.runs-at.dev,9d377e5f163d70c3e19a"
-      ]
-    }
-  }
+  "country": "IN"
 }
