@@ -1,0 +1,17 @@
+{
+  "name": "corvus",
+  "owner": {
+    "github": "Ahmed-Al-sineiti"
+  },
+  "claimedAt": "2026-12-07T20:00:00.000Z",
+  "records": {
+    "CNAME": "7732d0692cd91c40.vercel-dns-017.com"
+  },
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=corvus.runs-at.dev,4280369a57e160b04894"
+      ]
+    }
+  }
+}
