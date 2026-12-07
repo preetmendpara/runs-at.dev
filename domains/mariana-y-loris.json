@@ -4,6 +4,8 @@
     "github": "Elisarb"
   },
   "claimedAt": "2026-12-07T18:07:57.046Z",
-  "records": {},
+  "records": {
+    "CNAME": "elisarb.github.io"
+  },
   "country": "CH"
 }
