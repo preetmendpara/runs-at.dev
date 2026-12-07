@@ -11,6 +11,11 @@
   "subdomains": {
     "kartikey": {
       "CNAME": "8589fb4ace00fdc9.vercel-dns-017.com"
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=kartikey.runs-at.dev,cb3e397115824dd8bfb2"
+      ]
     }
   }
 }
