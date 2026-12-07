@@ -5,13 +5,10 @@
   },
   "claimedAt": "2026-12-07T08:53:13.886Z",
   "records": {
-    "URL": "https://portfolio-red-three-jhfova4y0m.vercel.app/"
+    "CNAME": "8589fb4ace00fdc9.vercel-dns-017.com"
   },
   "country": "IN",
   "subdomains": {
-    "kartikey": {
-      "CNAME": "8589fb4ace00fdc9.vercel-dns-017.com"
-    },
     "_vercel": {
       "TXT": [
         "vc-domain-verify=kartikey.runs-at.dev,cb3e397115824dd8bfb2"
