@@ -4,15 +4,14 @@
     "github": "juahcarlos"
   },
   "claimedAt": "2026-12-07T11:43:38.179Z",
-  "records": {},
+  "records": {
+    "A": [
+      "16.52.195.2"
+    ]
+  },
   "country": "GE",
   "subdomains": {
-    "dchat": {
-      "A": [
-        "16.52.195.2"
-      ]
-    },
-    "_tunnelto-verify.dchat": {
+    "_tunnelto-verify": {
       "TXT": [
         "w0zaxrUQYhzt6rnmkEMdw7Ehw3KG9rrH"
       ]
