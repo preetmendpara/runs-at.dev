@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "8589fb4ace00fdc9.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=kartikey.runs-at.dev,4800c212aa423841fa2b"
-      ]
-    }
-  }
+  "country": "IN"
 }
