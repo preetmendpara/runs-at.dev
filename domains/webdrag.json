@@ -5,5 +5,10 @@
   },
   "claimedAt": "2026-12-07T17:33:26.711Z",
   "records": {},
-  "country": "LU"
+  "country": "LU",
+  "subdomains": {
+    "www": {
+      "CNAME": "your-username.github.io"
+    }
+  }
 }
