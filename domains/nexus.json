@@ -4,6 +4,15 @@
     "github": "shahnawaz-khann"
   },
   "claimedAt": "2026-12-07T17:27:27.853Z",
-  "records": {},
-  "country": "IN"
+  "records": {
+    "CNAME": "0dc38409841a6658.vercel-dns-017.com"
+  },
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=nexus.runs-at.dev,a35354e901698cf61a96"
+      ]
+    }
+  }
 }
