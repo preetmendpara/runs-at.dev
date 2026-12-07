@@ -4,6 +4,8 @@
     "github": "estifanos1m"
   },
   "claimedAt": "2026-12-07T04:34:06.598Z",
-  "records": {},
+  "records": {
+    "CNAME": "estifanos1m.github.io"
+  },
   "country": "ET"
 }
