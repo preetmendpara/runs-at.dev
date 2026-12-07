@@ -4,14 +4,12 @@
     "github": "KarChikey420"
   },
   "claimedAt": "2026-12-07T08:53:13.886Z",
-  "records": {
-    "CNAME": "8589fb4ace00fdc9.vercel-dns-017.com"
-  },
+  "records": {},
   "country": "IN",
   "subdomains": {
     "_vercel": {
       "TXT": [
-        "vc-domain-verify=kartikey.runs-at.dev,cb3e397115824dd8bfb2"
+        "vc-domain-verify=kartikey.runs-at.dev,4800c212aa423841fa2b"
       ]
     }
   }
