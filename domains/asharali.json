@@ -5,5 +5,12 @@
   },
   "claimedAt": "2026-12-07T11:17:28.697Z",
   "records": {},
-  "country": "PK"
+  "country": "PK",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=asharali.runs-on.dev,98e2c38940529a396e58"
+      ]
+    }
+  }
 }
