@@ -2,8 +2,12 @@
   "github": "12fajraddress-tech",
   "included": 1,
   "adminGranted": 0,
-  "names": [],
-  "pending": {},
+  "names": [
+    "webdrag"
+  ],
+  "pending": {
+    "webdrag": "2026-12-07T17:33:26.836Z"
+  },
   "pullRequests": {},
   "history": []
 }
