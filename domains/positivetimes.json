@@ -4,6 +4,8 @@
     "github": "Alexustimenko"
   },
   "claimedAt": "2026-12-07T10:41:42.691Z",
-  "records": {},
+  "records": {
+    "CNAME": "positive-times.pages.dev"
+  },
   "country": "US"
 }
