@@ -9,6 +9,9 @@
   "subdomains": {
     "www": {
       "CNAME": "12fajraddress-tech.github.io"
+    },
+    "webpro": {
+      "CNAME": "12fajraddress-tech.github.io"
     }
   }
 }
