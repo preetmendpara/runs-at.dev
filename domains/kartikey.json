@@ -7,5 +7,10 @@
   "records": {
     "URL": "https://portfolio-red-three-jhfova4y0m.vercel.app/"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "kartikey": {
+      "CNAME": "8589fb4ace00fdc9.vercel-dns-017.com"
+    }
+  }
 }
