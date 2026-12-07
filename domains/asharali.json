@@ -8,11 +8,11 @@
   "country": "PK",
   "subdomains": {
     "asharali": {
-      "CNAME": "dac70e488e21d78d.vercel-dns-017.com"
+      "CNAME": "900365ac63689748.vercel-dns-017.com"
     },
     "_vercel": {
       "TXT": [
-        "vc-domain-verify=asharali.runs-at.dev,3d30522423fb3767a11c"
+        "vc-domain-verify=asharali.runs-at.dev,f35e2758ff3e572f21a9"
       ]
     }
   }
