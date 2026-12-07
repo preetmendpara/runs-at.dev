@@ -9,7 +9,7 @@
   "subdomains": {
     "_vercel": {
       "TXT": [
-        "vc-domain-verify=asharali.runs-on.dev,98e2c38940529a396e58"
+        "vc-domain-verify=asharali.runs-at.dev,3d30522423fb3767a11c"
       ]
     }
   }
