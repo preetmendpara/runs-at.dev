@@ -4,13 +4,10 @@
     "github": "nihal7xcr7"
   },
   "claimedAt": "2026-12-08T12:10:46.937Z",
-  "records": {},
-  "country": "IN",
-  "subdomains": {
-    "nihal": {
-      "TXT": [
-        "zoho-verification=zb76599500.zmverify.zoho.in"
-      ]
-    }
-  }
+  "records": {
+    "TXT": [
+      "zoho-verification=zb76599500.zmverify.zoho.in"
+    ]
+  },
+  "country": "IN"
 }
