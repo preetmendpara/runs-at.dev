@@ -4,31 +4,6 @@
     "github": "nihal7xcr7"
   },
   "claimedAt": "2026-12-08T12:10:46.937Z",
-  "records": {
-    "MX": [
-      {
-        "priority": 10,
-        "value": "mx.zoho.in"
-      },
-      {
-        "priority": 20,
-        "value": "mx2.zoho.in"
-      },
-      {
-        "priority": 50,
-        "value": "mx3.zoho.in"
-      }
-    ],
-    "TXT": [
-      "v=spf1 include:zoho.in ~all",
-      "v=spf1 include:zoho.in ~all",
-      "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCp206tojhEXQSPP+IR+caDUdLWpgxDkJnuiJStMAKgIADZvVn9KToyLB3+Qw2mSA3l0T2mkwLKkh1vu4KV8k0j4EOwqh9R+M+P/loEUEpHSBG27In80PeRnU2FbeJktuE9AuKLqLr4k30DoyTCs/OMWICOacstsfhqlq39ulAJUQIDAQAB"
-    ]
-  },
-  "country": "IN",
-  "subdomains": {
-    "zb76599500": {
-      "CNAME": "zmverify.zoho.in"
-    }
-  }
+  "records": {},
+  "country": "IN"
 }
