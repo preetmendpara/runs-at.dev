@@ -21,7 +21,8 @@
     ],
     "TXT": [
       "v=spf1 include:zoho.in ~all",
-      "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCSN0lZwgtgWQM+LVeisngznLy3D5X4J+L/hODec1ylXoFsBMkaSk95fU3N4JiaiM761n9ZCX9zpPWxMIYJhdhEQ5t5k5ugYdBxYDeV6Q3ytHnfpLhSO/J6wB3UR58yX6FUElihgLtDI2lPodIzdlgfQhhvLqs3pCuAC6u35tvNJwIDAQAB"
+      "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCSN0lZwgtgWQM+LVeisngznLy3D5X4J+L/hODec1ylXoFsBMkaSk95fU3N4JiaiM761n9ZCX9zpPWxMIYJhdhEQ5t5k5ugYdBxYDeV6Q3ytHnfpLhSO/J6wB3UR58yX6FUElihgLtDI2lPodIzdlgfQhhvLqs3pCuAC6u35tvNJwIDAQAB",
+      "v=spf1 include:zoho.in ~all"
     ]
   },
   "country": "IN",
