@@ -18,6 +18,9 @@
       "TXT": [
         "v=DMARC1; p=none;"
       ]
+    },
+    "accounts": {
+      "CNAME": "accounts.clerk.services"
     }
   }
 }
