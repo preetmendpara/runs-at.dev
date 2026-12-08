@@ -9,6 +9,10 @@
       {
         "priority": 10,
         "value": "mx.zoho.in"
+      },
+      {
+        "priority": 20,
+        "value": "mx2.zoho.in"
       }
     ]
   },
