@@ -13,6 +13,10 @@
       {
         "priority": 20,
         "value": "mx2.zoho.in"
+      },
+      {
+        "priority": 50,
+        "value": "mx3.zoho.in"
       }
     ]
   },
