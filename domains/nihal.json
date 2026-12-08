@@ -4,7 +4,14 @@
     "github": "nihal7xcr7"
   },
   "claimedAt": "2026-12-08T12:10:46.937Z",
-  "records": {},
+  "records": {
+    "MX": [
+      {
+        "priority": 10,
+        "value": "mx.zoho.in"
+      }
+    ]
+  },
   "country": "IN",
   "subdomains": {
     "zb76599500": {
