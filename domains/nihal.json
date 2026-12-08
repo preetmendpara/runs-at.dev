@@ -4,20 +4,6 @@
     "github": "nihal7xcr7"
   },
   "claimedAt": "2026-12-08T12:10:46.937Z",
-  "records": {
-    "MX": [
-      {
-        "priority": 10,
-        "value": "mx1.improvmx.com"
-      },
-      {
-        "priority": 20,
-        "value": "mx2.improvmx.com"
-      }
-    ],
-    "TXT": [
-      "v=spf1 include:spf.improvmx.com ~all"
-    ]
-  },
+  "records": {},
   "country": "IN"
 }
