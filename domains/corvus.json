@@ -4,6 +4,15 @@
     "github": "Ahmed-Al-sineiti"
   },
   "claimedAt": "2026-12-09T15:11:49.583Z",
-  "records": {},
-  "country": "EG"
+  "records": {
+    "CNAME": "7732d0692cd91c40.vercel-dns-017.com"
+  },
+  "country": "EG",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=corvus.runs-at.dev,4280369a57e160b04894"
+      ]
+    }
+  }
 }
