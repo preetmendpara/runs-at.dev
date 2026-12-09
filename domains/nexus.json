@@ -16,6 +16,9 @@
     },
     "accounts": {
       "CNAME": "accounts.clerk.services"
+    },
+    "clkmail": {
+      "CNAME": "mail.c04ucc0qfv39.clerk.services"
     }
   }
 }
