@@ -4,6 +4,10 @@
     "github": "nihal7xcr7"
   },
   "claimedAt": "2026-12-08T12:10:46.937Z",
-  "records": {},
+  "records": {
+    "TXT": [
+      "polpomail-verification=5924806d497a5a3c35c3232390210aca"
+    ]
+  },
   "country": "IN"
 }
