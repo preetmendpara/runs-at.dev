@@ -4,16 +4,6 @@
     "github": "nihal7xcr7"
   },
   "claimedAt": "2026-12-08T12:10:46.937Z",
-  "records": {
-    "MX": [
-      {
-        "priority": 10,
-        "value": "my.mailbux.com"
-      }
-    ],
-    "TXT": [
-      "v=spf1 include:msg25.com ~all"
-    ]
-  },
+  "records": {},
   "country": "IN"
 }
