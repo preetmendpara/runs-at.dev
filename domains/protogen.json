@@ -4,6 +4,17 @@
     "github": "CacheBeeper"
   },
   "claimedAt": "2026-12-09T19:47:42.634Z",
-  "records": {},
+  "records": {
+    "MX": [
+      {
+        "priority": 10,
+        "value": "mx1.improvmx.com"
+      },
+      {
+        "priority": 20,
+        "value": "mx2.improvmx.com"
+      }
+    ]
+  },
   "country": "HU"
 }
