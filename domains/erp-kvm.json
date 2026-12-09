@@ -5,15 +5,5 @@
   },
   "claimedAt": "2026-12-09T10:14:02.377Z",
   "records": {},
-  "country": "IN",
-  "subdomains": {
-    "erp-kvm": {
-      "CNAME": "b8a4d22fae8196be.vercel-dns-017.com"
-    },
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=erp-kvm.runs-at.dev,d6624aedf875750ab02f"
-      ]
-    }
-  }
+  "country": "IN"
 }
