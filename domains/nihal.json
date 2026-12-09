@@ -5,8 +5,11 @@
   },
   "claimedAt": "2026-12-08T12:10:46.937Z",
   "records": {
-    "TXT": [
-      "polpomail-verification=5924806d497a5a3c35c3232390210aca"
+    "MX": [
+      {
+        "priority": 10,
+        "value": "my.mailbux.com"
+      }
     ]
   },
   "country": "IN"
