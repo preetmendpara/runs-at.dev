@@ -4,6 +4,8 @@
     "github": "cdnoffer"
   },
   "claimedAt": "2026-12-09T06:13:52.253Z",
-  "records": {},
+  "records": {
+    "CNAME": "cdnoffer.github.io"
+  },
   "country": "CN"
 }
