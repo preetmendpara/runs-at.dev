@@ -2,8 +2,12 @@
   "github": "raydprivera-sys",
   "included": 1,
   "adminGranted": 0,
-  "names": [],
-  "pending": {},
+  "names": [
+    "blockverseplaynow"
+  ],
+  "pending": {
+    "blockverseplaynow": "2026-12-10T12:31:23.229Z"
+  },
   "pullRequests": {},
   "history": []
 }
