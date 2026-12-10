@@ -2,8 +2,12 @@
   "github": "misterendermen003-cyber",
   "included": 1,
   "adminGranted": 0,
-  "names": [],
-  "pending": {},
+  "names": [
+    "litera"
+  ],
+  "pending": {
+    "litera": "2026-12-10T13:21:01.397Z"
+  },
   "pullRequests": {},
   "history": []
 }
