@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "bbced33b6d491ce9.vercel-dns-017.com"
   },
-  "country": "IN",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=chauhan-smit.runs-at.dev,e0b7f5853fba73b6c88e"
-      ]
-    }
-  }
+  "country": "IN"
 }
