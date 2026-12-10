@@ -4,6 +4,8 @@
     "github": "lucasmlii"
   },
   "claimedAt": "2026-12-10T03:56:42.321Z",
-  "records": {},
+  "records": {
+    "CNAME": "lucasmlii.github.io"
+  },
   "country": "AU"
 }
