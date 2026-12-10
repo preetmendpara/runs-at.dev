@@ -4,6 +4,10 @@
     "github": "lumiaf"
   },
   "claimedAt": "2026-12-10T05:08:32.218Z",
-  "records": {},
+  "records": {
+    "A": [
+      "172.96.141.37"
+    ]
+  },
   "country": "US"
 }
