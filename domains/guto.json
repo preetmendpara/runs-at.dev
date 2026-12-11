@@ -7,6 +7,12 @@
   "records": {
     "A": [
       "76.76.21.21"
+    ],
+    "MX": [
+      {
+        "priority": 0,
+        "value": "mx1.forwardemail.net"
+      }
     ]
   },
   "country": "BR",
