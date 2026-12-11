@@ -12,6 +12,10 @@
       {
         "priority": 0,
         "value": "mx1.forwardemail.net"
+      },
+      {
+        "priority": 0,
+        "value": "mx2.forwardemail.net"
       }
     ]
   },
