@@ -20,7 +20,8 @@
     ],
     "TXT": [
       "forward-email=app.guto.life@gmail.com",
-      "forward-email=will:app.guto.life@gmail.com,founder:app.guto.life@gmail.com,contact:app.guto.life@gmail.com"
+      "forward-email=will:app.guto.life@gmail.com,founder:app.guto.life@gmail.com,contact:app.guto.life@gmail.com",
+      "v=spf1 a include:spf.forwardemail.net include:_spf.google.com -all"
     ]
   },
   "country": "BR",
