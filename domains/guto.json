@@ -4,6 +4,10 @@
     "github": "williangustavosantos-sys"
   },
   "claimedAt": "2026-12-11T09:55:21.162Z",
-  "records": {},
+  "records": {
+    "A": [
+      "76.76.21.21"
+    ]
+  },
   "country": "BR"
 }
