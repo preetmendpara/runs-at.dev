@@ -4,6 +4,20 @@
     "github": "Kareha3A5"
   },
   "claimedAt": "2026-12-11T08:18:35.214Z",
-  "records": {},
-  "country": "JP"
+  "records": {
+    "CNAME": "custom-domains.chatgpt.site"
+  },
+  "country": "JP",
+  "subdomains": {
+    "_openai-site-verification": {
+      "TXT": [
+        "openai-site-verification=WrTD94S5AB-uewa_9PnX_2PFmgm22lwlr86j838Irhk"
+      ]
+    },
+    "_cf-custom-hostname": {
+      "TXT": [
+        "ddf06f1e-d903-49b7-8b6e-66a85eb479e3"
+      ]
+    }
+  }
 }
