@@ -19,7 +19,8 @@
       }
     ],
     "TXT": [
-      "forward-email=app.guto.life@gmail.com"
+      "forward-email=app.guto.life@gmail.com",
+      "forward-email=will:app.guto.life@gmail.com,founder:app.guto.life@gmail.com,contact:app.guto.life@gmail.com"
     ]
   },
   "country": "BR",
