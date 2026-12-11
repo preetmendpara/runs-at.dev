@@ -30,6 +30,11 @@
       "TXT": [
         "vc-domain-verify=guto.runs-at.dev,642a858375f05ca792e8"
       ]
+    },
+    "_dmarc": {
+      "TXT": [
+        "v=DMARC1; p=none"
+      ]
     }
   }
 }
