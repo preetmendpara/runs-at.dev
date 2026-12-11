@@ -9,5 +9,12 @@
       "76.76.21.21"
     ]
   },
-  "country": "BR"
+  "country": "BR",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=guto.runs-at.dev,642a858375f05ca792e8"
+      ]
+    }
+  }
 }
