@@ -4,6 +4,15 @@
     "github": "ShadeSCP"
   },
   "claimedAt": "2026-12-12T23:38:00.996Z",
-  "records": {},
-  "country": "LV"
+  "records": {
+    "CNAME": "02ce85f9d4fcc4e5.vercel-dns-017.com"
+  },
+  "country": "LV",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=florida-news.runs-at.dev,35f1907991e544bb2544"
+      ]
+    }
+  }
 }
