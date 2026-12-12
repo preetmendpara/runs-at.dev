@@ -7,5 +7,12 @@
   "records": {
     "CNAME": "orbitpixelhub.github.io"
   },
-  "country": "US"
+  "country": "US",
+  "subdomains": {
+    "_sync-check": {
+      "TXT": [
+        "dns-check"
+      ]
+    }
+  }
 }
