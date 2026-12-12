@@ -4,6 +4,10 @@
     "github": "5294gdxg"
   },
   "claimedAt": "2026-12-12T15:59:05.699Z",
-  "records": {},
+  "records": {
+    "A": [
+      "43.226.47.152"
+    ]
+  },
   "country": "CN"
 }
