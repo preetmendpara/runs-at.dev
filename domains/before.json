@@ -4,6 +4,8 @@
     "github": "brzxi"
   },
   "claimedAt": "2026-12-12T03:59:18.344Z",
-  "records": {},
+  "records": {
+    "CNAME": "before-brzxi.pages.dev"
+  },
   "country": "SA"
 }
