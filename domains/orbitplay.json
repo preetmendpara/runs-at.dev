@@ -4,6 +4,8 @@
     "github": "logiff"
   },
   "claimedAt": "2026-12-12T03:27:48.712Z",
-  "records": {},
+  "records": {
+    "CNAME": "orbitpixelhub.github.io"
+  },
   "country": "US"
 }
