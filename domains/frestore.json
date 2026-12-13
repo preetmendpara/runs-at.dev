@@ -4,7 +4,9 @@
     "github": "yunusaay211-create"
   },
   "claimedAt": "2026-12-13T14:28:18.726Z",
-  "records": {},
+  "records": {
+    "CNAME": "custom-domains.chatgpt.site"
+  },
   "country": "TR",
   "subdomains": {
     "_openai-site-verification": {
