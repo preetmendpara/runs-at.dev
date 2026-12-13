@@ -4,9 +4,7 @@
     "github": "ProjectsByAshar"
   },
   "claimedAt": "2026-12-07T11:17:28.697Z",
-  "records": {
-    "URL": "https://protfolio-five-pearl.vercel.app/"
-  },
+  "records": {},
   "country": "PK",
   "subdomains": {
     "asharali": {
@@ -14,7 +12,7 @@
     },
     "_vercel": {
       "TXT": [
-        "vc-domain-verify=asharali.runs-at.dev,f35e2758ff3e572f21a9"
+        "vc-domain-verify=asharali.runs-at.dev,baaa0d5bcf7cb0dbbcee"
       ]
     }
   }
