@@ -5,5 +5,12 @@
   },
   "claimedAt": "2026-12-14T23:32:54.446Z",
   "records": {},
-  "country": "DE"
+  "country": "DE",
+  "subdomains": {
+    "verify-vqjcgdwgvyyacrkssd2c7zn0": {
+      "TXT": [
+        "a7ca0493af05a93a7a0c215e3f4849d1ef3d2b55f124544b237a1e7c915da48"
+      ]
+    }
+  }
 }
