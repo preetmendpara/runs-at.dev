@@ -1,0 +1,17 @@
+{
+  "name": "onda",
+  "owner": {
+    "github": "guallos"
+  },
+  "claimedAt": "2026-12-14T01:03:11.017Z",
+  "records": {
+    "CNAME": "cname.vercel-dns.com"
+  },
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=onda.runs-at.dev,fd62c2e9e4ad7638ecd8"
+      ]
+    }
+  }
+}
