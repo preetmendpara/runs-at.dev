@@ -14,6 +14,9 @@
         "priority": 20,
         "value": "mx2.forwardemail.net"
       }
+    ],
+    "TXT": [
+      "forward-email=h1q8z6ktq1@ae3650.xyz"
     ]
   },
   "country": "US"
