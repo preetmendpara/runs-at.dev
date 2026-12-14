@@ -4,6 +4,20 @@
     "github": "arrushsharrma09-arch"
   },
   "claimedAt": "2026-12-14T17:00:28.233Z",
-  "records": {},
-  "country": "IN"
+  "records": {
+    "CNAME": "custom-domains.chatgpt.site"
+  },
+  "country": "IN",
+  "subdomains": {
+    "_openai-site-verification": {
+      "TXT": [
+        "openai-site-verification=eFFcvHBRAoy6S3emt-FVB6LF0_Zeb4YZDUl5XgkEILU"
+      ]
+    },
+    "_cf-custom-hostname": {
+      "TXT": [
+        "9e85fa3e-dacf-4c85-a8c2-70b8493c2cd9"
+      ]
+    }
+  }
 }
