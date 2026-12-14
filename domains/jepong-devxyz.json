@@ -4,6 +4,31 @@
     "github": "JepongDevxyz"
   },
   "claimedAt": "2026-12-14T16:52:17.928Z",
-  "records": {},
-  "country": "PH"
+  "records": {
+    "A": [
+      "76.76.21.21"
+    ],
+    "TXT": [
+      "forward-email=https://temp-mail.businessdevgithubjepong.workers.dev/open_api/inbound/forward-email",
+      "v=spf1 a mx include:spf.forwardemail.net ~all"
+    ],
+    "MX": [
+      {
+        "priority": 10,
+        "value": "mx1.forwardemail.net"
+      },
+      {
+        "priority": 20,
+        "value": "mx2.forwardemail.net"
+      }
+    ]
+  },
+  "country": "PH",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=jepong-devxyz.runs-at.dev,40059d413a407888308f"
+      ]
+    }
+  }
 }
