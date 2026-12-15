@@ -6,7 +6,8 @@
   "claimedAt": "2026-12-15T16:00:59.265Z",
   "records": {
     "TXT": [
-      "brevo-code:df1296d3c9ab5beeddaf529c8170576a"
+      "brevo-code:df1296d3c9ab5beeddaf529c8170576a",
+      "v=DMARC1; p=none; rua=mailto:rua@dmarc.brevo.com"
     ]
   },
   "country": "ZA"
