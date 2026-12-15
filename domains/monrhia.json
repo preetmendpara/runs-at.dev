@@ -4,6 +4,8 @@
     "github": "niqledesma"
   },
   "claimedAt": "2026-12-15T11:42:38.027Z",
-  "records": {},
+  "records": {
+    "CNAME": "niqledesma.github.io"
+  },
   "country": "PH"
 }
