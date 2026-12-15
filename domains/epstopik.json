@@ -5,5 +5,9 @@
   },
   "claimedAt": "2026-12-13T11:28:22.974Z",
   "records": {},
-  "country": "LK"
+  "country": "LK",
+  "nameservers": [
+    "ns1.desec.io",
+    "ns2.desec.org"
+  ]
 }
