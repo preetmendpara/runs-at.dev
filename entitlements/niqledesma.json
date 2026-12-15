@@ -2,8 +2,12 @@
   "github": "niqledesma",
   "included": 1,
   "adminGranted": 0,
-  "names": [],
-  "pending": {},
+  "names": [
+    "monrhia"
+  ],
+  "pending": {
+    "monrhia": "2026-12-15T11:42:38.201Z"
+  },
   "pullRequests": {},
   "history": []
 }
