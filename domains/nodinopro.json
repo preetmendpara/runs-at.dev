@@ -4,6 +4,10 @@
     "github": "vusimahlangu"
   },
   "claimedAt": "2026-12-15T16:00:59.265Z",
-  "records": {},
+  "records": {
+    "TXT": [
+      "brevo-code:df1296d3c9ab5beeddaf529c8170576a"
+    ]
+  },
   "country": "ZA"
 }
