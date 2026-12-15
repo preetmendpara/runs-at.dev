@@ -4,6 +4,15 @@
     "github": "honnon"
   },
   "claimedAt": "2026-12-15T21:32:11.404Z",
-  "records": {},
-  "country": "VN"
+  "records": {
+    "CNAME": "016fd6d387bfad86.vercel-dns-017.com"
+  },
+  "country": "VN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=designvault.runs-at.dev,a3fb1900d3d9d70b9a45"
+      ]
+    }
+  }
 }
