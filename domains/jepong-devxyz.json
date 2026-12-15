@@ -23,12 +23,5 @@
       }
     ]
   },
-  "country": "PH",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=jepong-devxyz.runs-at.dev,40059d413a407888308f"
-      ]
-    }
-  }
+  "country": "PH"
 }
