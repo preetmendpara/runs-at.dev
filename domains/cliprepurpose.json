@@ -9,6 +9,11 @@
   "subdomains": {
     "cliprepurpose": {
       "CNAME": "8118df8e449ecbd1.vercel-dns-017.com"
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=cliprepurpose.runs-at.dev,e1a30d909be8d5630c42"
+      ]
     }
   }
 }
