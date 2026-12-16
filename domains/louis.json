@@ -5,5 +5,10 @@
   },
   "claimedAt": "2026-12-16T16:46:17.372Z",
   "records": {},
-  "country": "DE"
+  "country": "DE",
+  "subdomains": {
+    "learn": {
+      "CNAME": "louisdeveloped.github.io"
+    }
+  }
 }
