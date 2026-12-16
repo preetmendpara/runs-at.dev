@@ -7,15 +7,5 @@
   "records": {
     "URL": "https://ashar-three.vercel.app/"
   },
-  "country": "PK",
-  "subdomains": {
-    "asharali": {
-      "CNAME": "25fc3912b16d08f9.vercel-dns-017.com"
-    },
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=asharali.runs-at.dev,baaa0d5bcf7cb0dbbcee"
-      ]
-    }
-  }
+  "country": "PK"
 }
