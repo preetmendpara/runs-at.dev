@@ -5,5 +5,10 @@
   },
   "claimedAt": "2026-12-16T07:09:34.434Z",
   "records": {},
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "cliprepurpose": {
+      "CNAME": "8118df8e449ecbd1.vercel-dns-017.com"
+    }
+  }
 }
