@@ -4,6 +4,15 @@
     "github": "Phinehas-Hashi"
   },
   "claimedAt": "2026-12-16T04:48:45.294Z",
-  "records": {},
-  "country": "KE"
+  "records": {
+    "CNAME": "0a874a22a76d5c70.vercel-dns-017.com"
+  },
+  "country": "KE",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=sparkstackacademy.runs-at.dev,fa6d75f6c4f0503f7a54"
+      ]
+    }
+  }
 }
