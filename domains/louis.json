@@ -7,7 +7,7 @@
   "records": {},
   "country": "DE",
   "subdomains": {
-    "learn": {
+    "study": {
       "CNAME": "louisdeveloped.github.io"
     }
   }
