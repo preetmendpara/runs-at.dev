@@ -4,6 +4,20 @@
     "github": "ayaya2778"
   },
   "claimedAt": "2026-12-17T03:17:47.216Z",
-  "records": {},
-  "country": "TW"
+  "records": {
+    "CNAME": "custom-domains.chatgpt.site"
+  },
+  "country": "TW",
+  "subdomains": {
+    "_openai-site-verification": {
+      "TXT": [
+        "openai-site-verification=JXtDJJdj1GvONbuqRHRUJlmzWMrzU5Y6HFSYd-VvqXE"
+      ]
+    },
+    "_cf-custom-hostname": {
+      "TXT": [
+        "5b3a9bee-7608-4a45-ad38-d336c4110908"
+      ]
+    }
+  }
 }
