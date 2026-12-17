@@ -8,5 +8,12 @@
   "country": "VN",
   "profile": {
     "name": "nem chua thanh hóa"
+  },
+  "subdomains": {
+    "_discord": {
+      "TXT": [
+        "dh=d9e64c63894b6c0fb5f4de137f12a673030081cf"
+      ]
+    }
   }
 }
