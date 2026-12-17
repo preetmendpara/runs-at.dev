@@ -7,5 +7,10 @@
   "records": {
     "CNAME": "subzc.github.io"
   },
-  "country": "BR"
+  "country": "BR",
+  "subdomains": {
+    "projectchess": {
+      "CNAME": "subzc.github.io"
+    }
+  }
 }
