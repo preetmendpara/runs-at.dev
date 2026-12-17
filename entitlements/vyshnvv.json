@@ -2,8 +2,12 @@
   "github": "vyshnvv",
   "included": 1,
   "adminGranted": 0,
-  "names": [],
-  "pending": {},
+  "names": [
+    "vyzz"
+  ],
+  "pending": {
+    "vyzz": "2026-12-17T12:46:44.436Z"
+  },
   "pullRequests": {},
   "history": []
 }
