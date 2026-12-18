@@ -4,6 +4,8 @@
     "github": "Hoodblaqo"
   },
   "claimedAt": "2026-12-09T19:48:28.181Z",
-  "records": {},
+  "records": {
+    "CNAME": "hoodblaqo.github.io"
+  },
   "country": "NL"
 }
