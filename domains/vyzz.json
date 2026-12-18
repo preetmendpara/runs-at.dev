@@ -5,13 +5,5 @@
   },
   "claimedAt": "2026-12-17T12:46:44.321Z",
   "records": {},
-  "country": "IN",
-  "subdomains": {
-    "octo-ip": {
-      "CNAME": "subnet-calculator-afz.pages.dev"
-    },
-    "octo": {
-      "CNAME": "subnet-calculator-afz.pages.dev"
-    }
-  }
+  "country": "IN"
 }
