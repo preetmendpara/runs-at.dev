@@ -4,6 +4,20 @@
     "github": "devsodage7"
   },
   "claimedAt": "2026-12-18T09:24:11.417Z",
-  "records": {},
-  "country": "IN"
+  "records": {
+    "CNAME": "custom-domains.chatgpt.site"
+  },
+  "country": "IN",
+  "subdomains": {
+    "_openai-site-verification": {
+      "TXT": [
+        "openai-site-verification=1FIP46PfgNNvs-aptdPxx8W3cwJSnXJluKyZIv-Ew-Q"
+      ]
+    },
+    "_cf-custom-hostname": {
+      "TXT": [
+        "0a6d09b0-a153-4e91-8d6e-e13e986c36a6"
+      ]
+    }
+  }
 }
