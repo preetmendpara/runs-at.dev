@@ -5,5 +5,26 @@
   },
   "claimedAt": "2026-12-09T19:48:28.181Z",
   "records": {},
-  "country": "NL"
+  "country": "NL",
+  "subdomains": {
+    "ramn": {
+      "MX": [
+        {
+          "priority": 10,
+          "value": "receive-euw1.forge.rmta.net"
+        }
+      ]
+    },
+    "_dmarc": {
+      "TXT": [
+        "v=DMARC1; p=none;"
+      ]
+    },
+    "rsend-ramn": {
+      "CNAME": "rsend-euw1.forge.rmta.net"
+    },
+    "send-ramn": {
+      "CNAME": "send.forge.rmta.net"
+    }
+  }
 }
