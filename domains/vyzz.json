@@ -9,6 +9,9 @@
   "subdomains": {
     "octo-ip": {
       "CNAME": "subnet-calculator-afz.pages.dev"
+    },
+    "octo": {
+      "CNAME": "subnet-calculator-afz.pages.dev"
     }
   }
 }
