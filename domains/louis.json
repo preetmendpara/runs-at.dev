@@ -9,6 +9,9 @@
   "subdomains": {
     "studyapp": {
       "CNAME": "louisdeveloped.github.io"
+    },
+    "daily": {
+      "CNAME": "louisdeveloped.github.io"
     }
   }
 }
