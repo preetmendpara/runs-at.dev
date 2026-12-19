@@ -4,6 +4,8 @@
     "github": "Net-User-pixel"
   },
   "claimedAt": "2026-12-19T19:15:20.861Z",
-  "records": {},
+  "records": {
+    "CNAME": "net-user-pixel.github.io"
+  },
   "country": "NG"
 }
