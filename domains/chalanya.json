@@ -5,5 +5,9 @@
   },
   "claimedAt": "2026-12-20T08:34:28.422Z",
   "records": {},
-  "country": "LK"
+  "country": "LK",
+  "profile": {
+    "name": "Chalanya Ranaweera",
+    "bio": "BSc. Engineering (hons) in Mechanical Engineering"
+  }
 }
