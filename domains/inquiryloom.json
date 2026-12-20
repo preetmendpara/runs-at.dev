@@ -4,6 +4,35 @@
     "github": "mitaliudani"
   },
   "claimedAt": "2026-12-20T13:09:16.212Z",
-  "records": {},
-  "country": "IN"
+  "records": {
+    "MX": [
+      {
+        "priority": 10,
+        "value": "mx1.improvmx.com"
+      },
+      {
+        "priority": 20,
+        "value": "mx2.improvmx.com"
+      }
+    ],
+    "TXT": [
+      "v=spf1 include:spf.improvmx.com ~all"
+    ]
+  },
+  "country": "IN",
+  "subdomains": {
+    "www": {
+      "CNAME": "custom-domains.chatgpt.site"
+    },
+    "_openai-site-verification.www": {
+      "TXT": [
+        "openai-site-verification=AApO66lUo_7oJeqvo9TdKPdpU4erjCk24Z5R2UrTTQw"
+      ]
+    },
+    "_cf-custom-hostname.www": {
+      "TXT": [
+        "0771115f-7d88-4e12-ba4a-201894889523"
+      ]
+    }
+  }
 }
