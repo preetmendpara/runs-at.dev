@@ -4,6 +4,8 @@
     "github": "ANIME12356"
   },
   "claimedAt": "2026-12-21T04:36:02.849Z",
-  "records": {},
+  "records": {
+    "CNAME": "site.github.io"
+  },
   "country": "BR"
 }
