@@ -9,12 +9,5 @@
       "13.61.9.103"
     ]
   },
-  "country": "GE",
-  "subdomains": {
-    "_tunnelto-verify": {
-      "TXT": [
-        "w0zaxrUQYhzt6rnmkEMdw7Ehw3KG9rrH"
-      ]
-    }
-  }
+  "country": "GE"
 }
