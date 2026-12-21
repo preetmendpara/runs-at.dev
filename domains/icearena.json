@@ -4,6 +4,8 @@
     "github": "yuyu123456608"
   },
   "claimedAt": "2026-12-21T17:00:52.642Z",
-  "records": {},
+  "records": {
+    "CNAME": "yuyu123456608.github.io"
+  },
   "country": "CN"
 }
