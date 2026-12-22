@@ -4,11 +4,8 @@
     "github": "Djsagardon"
   },
   "claimedAt": "2026-12-22T10:19:05.846Z",
-  "records": {},
-  "country": "IN",
-  "subdomains": {
-    "bondly": {
-      "CNAME": "djsagardon.github.io"
-    }
-  }
+  "records": {
+    "CNAME": "djsagardon.github.io"
+  },
+  "country": "IN"
 }
