@@ -2,8 +2,12 @@
   "github": "djsagardon",
   "included": 1,
   "adminGranted": 0,
-  "names": [],
-  "pending": {},
+  "names": [
+    "bondlyapp"
+  ],
+  "pending": {
+    "bondlyapp": "2026-12-22T12:37:56.577Z"
+  },
   "pullRequests": {},
   "history": []
 }
