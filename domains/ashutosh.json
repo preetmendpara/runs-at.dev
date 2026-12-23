@@ -4,6 +4,15 @@
     "github": "ashutoshmaddy333"
   },
   "claimedAt": "2026-12-23T06:50:06.778Z",
-  "records": {},
-  "country": "IN"
+  "records": {
+    "CNAME": "497781d908ade46d.vercel-dns-017.com"
+  },
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=ashutosh.runs-at.dev,e6a9955789cb28414021"
+      ]
+    }
+  }
 }
