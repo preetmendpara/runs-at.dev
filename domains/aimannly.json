@@ -5,5 +5,9 @@
   },
   "claimedAt": "2026-12-23T05:42:56.293Z",
   "records": {},
-  "country": "ID"
+  "country": "ID",
+  "profile": {
+    "name": "aimannly",
+    "bio": "having fun!"
+  }
 }
