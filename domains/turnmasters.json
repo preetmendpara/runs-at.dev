@@ -10,5 +10,10 @@
   "country": "DE",
   "profile": {
     "name": "milan32gth"
+  },
+  "subdomains": {
+    "milan32gth": {
+      "CNAME": "milan32gth.github.io"
+    }
   }
 }
