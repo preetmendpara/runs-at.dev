@@ -4,6 +4,15 @@
     "github": "low4k"
   },
   "claimedAt": "2026-12-23T02:32:32.506Z",
-  "records": {},
-  "country": "US"
+  "records": {
+    "CNAME": "ldm5e2b6.up.railway.app"
+  },
+  "country": "US",
+  "subdomains": {
+    "_railway-verify": {
+      "TXT": [
+        "railway-verify=71694c541bf188cf82bb15e681400d69e144f7fdc68b2a996c0677296b066b46"
+      ]
+    }
+  }
 }
