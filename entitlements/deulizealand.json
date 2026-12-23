@@ -2,8 +2,12 @@
   "github": "deulizealand",
   "included": 1,
   "adminGranted": 0,
-  "names": [],
-  "pending": {},
+  "names": [
+    "zuper"
+  ],
+  "pending": {
+    "zuper": "2026-12-23T09:17:56.398Z"
+  },
   "pullRequests": {},
   "history": []
 }
