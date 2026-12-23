@@ -4,6 +4,8 @@
     "github": "M11-Developer"
   },
   "claimedAt": "2026-12-23T16:52:12.579Z",
-  "records": {},
+  "records": {
+    "CNAME": "cname.vercel-dns.com"
+  },
   "country": "EG"
 }
