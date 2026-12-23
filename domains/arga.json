@@ -5,5 +5,9 @@
   },
   "claimedAt": "2026-12-23T15:12:39.316Z",
   "records": {},
-  "country": "ID"
+  "country": "ID",
+  "nameservers": [
+    "ns7.nameserveit.com",
+    "ns8.nameserveit.com"
+  ]
 }
