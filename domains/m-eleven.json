@@ -4,8 +4,16 @@
     "github": "M11-Developer"
   },
   "claimedAt": "2026-12-23T16:52:12.579Z",
-  "records": {
-    "CNAME": "cname.vercel-dns.com"
-  },
-  "country": "EG"
+  "records": {},
+  "country": "EG",
+  "subdomains": {
+    "m-eleven": {
+      "CNAME": "8d1d17472ddf7bd6.vercel-dns-017.com"
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=m-eleven.runs-at.dev,27d5e46ede6a51666fd0"
+      ]
+    }
+  }
 }
