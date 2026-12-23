@@ -4,13 +4,10 @@
     "github": "mommyhh"
   },
   "claimedAt": "2026-12-23T15:26:38.057Z",
-  "records": {},
-  "country": "AU",
-  "subdomains": {
-    "just-host": {
-      "A": [
-        "208.84.102.5"
-      ]
-    }
-  }
+  "records": {
+    "A": [
+      "208.84.102.5"
+    ]
+  },
+  "country": "AU"
 }
