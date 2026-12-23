@@ -4,6 +4,8 @@
     "github": "nguyenhaivn"
   },
   "claimedAt": "2026-12-23T05:28:35.230Z",
-  "records": {},
+  "records": {
+    "CNAME": "nolane.pages.dev"
+  },
   "country": "VN"
 }
