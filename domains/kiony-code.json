@@ -7,12 +7,5 @@
   "records": {
     "CNAME": "1ece0e32fd3f35fc.vercel-dns-017.com"
   },
-  "country": "UA",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=kiony-code.runs-at.dev,3bc09ee1d6bb671a98aa"
-      ]
-    }
-  }
+  "country": "UA"
 }
