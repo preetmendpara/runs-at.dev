@@ -5,5 +5,10 @@
   },
   "claimedAt": "2026-12-24T09:59:26.508Z",
   "records": {},
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "gladi": {
+      "CNAME": "effd17ee5e20220c.vercel-dns-017.com"
+    }
+  }
 }
