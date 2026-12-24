@@ -9,6 +9,11 @@
   "subdomains": {
     "gladi": {
       "CNAME": "effd17ee5e20220c.vercel-dns-017.com"
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=gladi.runs-at.dev,00db0457b1d275d4ee94"
+      ]
     }
   }
 }
