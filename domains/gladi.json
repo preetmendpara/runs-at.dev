@@ -5,5 +5,12 @@
   },
   "claimedAt": "2026-12-24T09:59:26.508Z",
   "records": {},
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=gladi.runs-at.dev,f2a4c84c299da343dec9"
+      ]
+    }
+  }
 }
