@@ -5,5 +5,15 @@
   },
   "claimedAt": "2026-12-24T06:50:33.980Z",
   "records": {},
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "smloop": {
+      "CNAME": "4bed35359b8a9840.vercel-dns-017.com"
+    },
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=smloop.runs-at.dev,0e924f799f12adbe419e"
+      ]
+    }
+  }
 }
