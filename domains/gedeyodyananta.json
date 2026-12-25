@@ -4,6 +4,8 @@
     "github": "gedeyodyananta"
   },
   "claimedAt": "2026-12-24T14:26:32.445Z",
-  "records": {},
+  "records": {
+    "CNAME": "gedeyodyananta.pages.dev"
+  },
   "country": "ID"
 }
