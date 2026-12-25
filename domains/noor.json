@@ -5,5 +5,10 @@
   },
   "claimedAt": "2026-12-25T20:49:39.064Z",
   "records": {},
-  "country": "EG"
+  "country": "EG",
+  "subdomains": {
+    "noor": {
+      "CNAME": "anasgamerzone.github.io"
+    }
+  }
 }
