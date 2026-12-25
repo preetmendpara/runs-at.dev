@@ -11,7 +11,7 @@
   "subdomains": {
     "_vercel": {
       "TXT": [
-        "vc-domain-verify=smloop.runs-at.dev,0e924f799f12adbe419e"
+        "vc-domain-verify=smloop.runs-at.dev,f0e1cd83555a8ecf70d2"
       ]
     }
   }
