@@ -4,6 +4,20 @@
     "github": "SillyCatty"
   },
   "claimedAt": "2026-12-26T22:15:53.754Z",
-  "records": {},
-  "country": "BG"
+  "records": {
+    "CNAME": "custom-domains.chatgpt.site"
+  },
+  "country": "BG",
+  "subdomains": {
+    "_openai-site-verification": {
+      "TXT": [
+        "openai-site-verification=vMzJzjgghZ2qQOVdXM2TNG4S1eCR_efysEsgo7d6ovE"
+      ]
+    },
+    "_cf-custom-hostname": {
+      "TXT": [
+        "fb9ac364-db4e-498c-890d-6b42136140f0"
+      ]
+    }
+  }
 }
