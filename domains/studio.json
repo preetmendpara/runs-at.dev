@@ -5,5 +5,12 @@
   },
   "claimedAt": "2026-12-26T00:28:00.229Z",
   "records": {},
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_waybook": {
+      "TXT": [
+        "6c10377fc7644093a54297cb9efe50de63f2d1210afb9a28"
+      ]
+    }
+  }
 }
