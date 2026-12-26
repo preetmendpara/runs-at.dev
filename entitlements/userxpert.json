@@ -2,8 +2,12 @@
   "github": "userxpert",
   "included": 1,
   "adminGranted": 0,
-  "names": [],
-  "pending": {},
+  "names": [
+    "studio"
+  ],
+  "pending": {
+    "studio": "2026-12-26T00:28:00.344Z"
+  },
   "pullRequests": {},
   "history": []
 }
