@@ -4,6 +4,10 @@
     "github": "mpsinghmandawariya"
   },
   "claimedAt": "2026-12-10T13:36:31.450Z",
-  "records": {},
+  "records": {
+    "A": [
+      "54.153.228.135"
+    ]
+  },
   "country": "IN"
 }
