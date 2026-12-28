@@ -4,6 +4,20 @@
     "github": "im-xiangda-li"
   },
   "claimedAt": "2026-12-28T17:12:26.012Z",
-  "records": {},
-  "country": "AU"
+  "records": {
+    "CNAME": "custom-domains.chatgpt.site"
+  },
+  "country": "AU",
+  "subdomains": {
+    "_openai-site-verification": {
+      "TXT": [
+        "openai-site-verification=SK7F8ZdKn5cn8SF_GQbPIu2PEQ8ZQGEu0NTqgBghXZ0"
+      ]
+    },
+    "_cf-custom-hostname": {
+      "TXT": [
+        "0dc314f6-bdf0-4b9e-bde9-e60bdbd0a74c"
+      ]
+    }
+  }
 }
