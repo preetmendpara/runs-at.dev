@@ -4,15 +4,6 @@
     "github": "Camacho97"
   },
   "claimedAt": "2026-12-28T08:56:56.677Z",
-  "records": {
-    "CNAME": "d0f7fd4fb56566a8.vercel-dns-017.com"
-  },
-  "country": "ES",
-  "subdomains": {
-    "_vercel": {
-      "TXT": [
-        "vc-domain-verify=archivos-app-ope.runs-at.dev,1b0c175d20f72c7edcb5"
-      ]
-    }
-  }
+  "records": {},
+  "country": "ES"
 }
