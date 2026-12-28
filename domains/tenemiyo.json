@@ -4,13 +4,14 @@
     "github": "tenemiyo"
   },
   "claimedAt": "2026-12-28T04:51:16.224Z",
-  "records": {
-    "A": [
-      "221.249.44.112"
-    ]
-  },
+  "records": {},
   "country": "JP",
   "subdomains": {
+    "def": {
+      "A": [
+        "221.249.44.112"
+      ]
+    },
     "vpn": {
       "A": [
         "221.249.44.112"
