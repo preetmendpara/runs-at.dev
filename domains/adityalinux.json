@@ -4,11 +4,10 @@
     "github": "TechAdityaBRO"
   },
   "claimedAt": "2026-12-28T14:30:39.503Z",
-  "records": {
-    "A": [
-      "185.199.108.153",
-      "185.199.110.153"
-    ]
-  },
-  "country": "IN"
+  "records": {},
+  "country": "IN",
+  "nameservers": [
+    "ns1.hostry.com",
+    "ns2.hostry.com"
+  ]
 }
