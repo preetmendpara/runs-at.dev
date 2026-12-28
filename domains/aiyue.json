@@ -4,6 +4,8 @@
     "github": "Linmord"
   },
   "claimedAt": "2026-12-28T19:33:31.938Z",
-  "records": {},
+  "records": {
+    "CNAME": "linmod-home.pages.dev"
+  },
   "country": "JP"
 }
