@@ -6,21 +6,8 @@
   "claimedAt": "2026-12-28T04:51:16.224Z",
   "records": {},
   "country": "JP",
-  "subdomains": {
-    "def": {
-      "A": [
-        "221.249.44.112"
-      ]
-    },
-    "vpn": {
-      "A": [
-        "221.249.44.112"
-      ]
-    },
-    "pararel-paradox": {
-      "A": [
-        "221.249.44.112"
-      ]
-    }
-  }
+  "nameservers": [
+    "ns1.desec.io",
+    "ns2.desec.org"
+  ]
 }
