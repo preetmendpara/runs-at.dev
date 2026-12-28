@@ -5,7 +5,14 @@
   },
   "claimedAt": "2026-12-28T17:50:42.064Z",
   "records": {
-    "CNAME": "cname.vercel-dns.com"
+    "CNAME": "47cdd03e7ca2d395.vercel-dns-017.com"
   },
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=devflow.runs-at.dev,61d4a35fa76d4257f76b"
+      ]
+    }
+  }
 }
