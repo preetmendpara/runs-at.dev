@@ -4,6 +4,8 @@
     "github": "sanjaykamal2006"
   },
   "claimedAt": "2026-12-28T17:50:42.064Z",
-  "records": {},
+  "records": {
+    "CNAME": "cname.vercel-dns.com"
+  },
   "country": "IN"
 }
