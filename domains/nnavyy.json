@@ -9,6 +9,16 @@
   },
   "country": "ID",
   "profile": {
-    "name": "nnavyy"
+    "name": "nnavyy",
+    "links": [
+      {
+        "label": "Портфоліо Крістіни · Українська",
+        "url": "https://kristina-nnavyy.pages.dev/"
+      },
+      {
+        "label": "Kristina’s portfolio · English",
+        "url": "https://kristina-nnavyy.pages.dev/index-en"
+      }
+    ]
   }
 }
