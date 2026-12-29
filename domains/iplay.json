@@ -6,11 +6,8 @@
   "claimedAt": "2026-12-29T10:01:01.900Z",
   "records": {},
   "country": "IN",
-  "subdomains": {
-    "verify-6od9x1b6elwpqakg3de57sdu": {
-      "TXT": [
-        "294bced8c5efc0356e9b63043f245128b76a53cd79db19e3f64cc2711e3ed1c"
-      ]
-    }
-  }
+  "nameservers": [
+    "ns1.desec.io",
+    "ns2.desec.org"
+  ]
 }
