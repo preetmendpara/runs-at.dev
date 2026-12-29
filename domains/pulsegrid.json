@@ -4,11 +4,8 @@
     "github": "lokeshpuri9779-alt"
   },
   "claimedAt": "2026-12-29T14:53:30.457Z",
-  "records": {},
-  "country": "IN",
-  "subdomains": {
-    "www": {
-      "CNAME": "lokeshpuri9779-alt.github.io"
-    }
-  }
+  "records": {
+    "CNAME": "lokeshpuri9779-alt.github.io"
+  },
+  "country": "IN"
 }
