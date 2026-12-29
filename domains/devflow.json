@@ -14,5 +14,8 @@
         "vc-domain-verify=devflow.runs-at.dev,61d4a35fa76d4257f76b"
       ]
     }
+  },
+  "profile": {
+    "bio": "Building something on the web."
   }
 }
