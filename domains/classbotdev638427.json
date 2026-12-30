@@ -5,5 +5,13 @@
   },
   "claimedAt": "2026-12-30T14:53:01.469Z",
   "records": {},
-  "country": "KZ"
+  "country": "KZ",
+  "subdomains": {
+    "rsend": {
+      "CNAME": "rsend-apne1.forge.rmta.net"
+    },
+    "send": {
+      "CNAME": "send.forge.rmta.net"
+    }
+  }
 }
