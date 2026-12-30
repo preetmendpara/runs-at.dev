@@ -4,6 +4,15 @@
     "github": "r91081607-prog"
   },
   "claimedAt": "2026-12-30T20:13:18.800Z",
-  "records": {},
-  "country": "FI"
+  "records": {
+    "CNAME": "4hozd44u.up.railway.app"
+  },
+  "country": "FI",
+  "subdomains": {
+    "_railway-verify": {
+      "TXT": [
+        "railway-verify=48c1ac844e918295bedc9a8fe02d3db49fda42df8aa99e4a285e299844f9d6bc"
+      ]
+    }
+  }
 }
