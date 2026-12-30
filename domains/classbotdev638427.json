@@ -6,17 +6,10 @@
   "claimedAt": "2026-12-30T14:53:01.469Z",
   "records": {},
   "country": "KZ",
-  "subdomains": {
-    "rsend": {
-      "CNAME": "rsend-apne1.forge.rmta.net"
-    },
-    "send": {
-      "CNAME": "send.forge.rmta.net"
-    },
-    "_dmarc": {
-      "TXT": [
-        "v=DMARC1; p=none;"
-      ]
-    }
-  }
+  "nameservers": [
+    "ns81.cloudns.net",
+    "ns82.cloudns.com",
+    "ns83.cloudns.net",
+    "ns84.cloudns.uk"
+  ]
 }
