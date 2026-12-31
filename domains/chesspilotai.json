@@ -4,6 +4,20 @@
     "github": "lemonk1233"
   },
   "claimedAt": "2026-12-31T17:16:47.330Z",
-  "records": {},
-  "country": "US"
+  "records": {
+    "CNAME": "custom-domains.chatgpt.site"
+  },
+  "country": "US",
+  "subdomains": {
+    "_openai-site-verification": {
+      "TXT": [
+        "openai-site-verification=BSy88Cam1Tsdni8fiSON0lNOxPYAiOz1BN15DeKpnpc"
+      ]
+    },
+    "_cf-custom-hostname": {
+      "TXT": [
+        "e1e9c047-fd45-46ff-94fb-1f47d4fb0942"
+      ]
+    }
+  }
 }
