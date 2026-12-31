@@ -4,8 +4,13 @@
     "github": "PINKFREAKSTUDIO"
   },
   "claimedAt": "2026-12-05T00:03:17.033Z",
-  "records": {
-    "URL": "https://Fateandfound.github.io"
-  },
-  "country": "NZ"
+  "records": {},
+  "country": "NZ",
+  "subdomains": {
+    "_github-pages-challenge-pinkfreakstudio.fateandfound": {
+      "TXT": [
+        "3389c7585b9ff6584c0ca59cd2f165"
+      ]
+    }
+  }
 }
