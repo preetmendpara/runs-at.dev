@@ -4,6 +4,8 @@
     "github": "MorsalinBro"
   },
   "claimedAt": "2026-12-31T18:37:10.385Z",
-  "records": {},
+  "records": {
+    "CNAME": "chatxbd.morsalin-bro.workers.dev"
+  },
   "country": "BD"
 }
