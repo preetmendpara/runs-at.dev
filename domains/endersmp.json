@@ -7,5 +7,13 @@
   "records": {
     "CNAME": "adambahgat2005-rgb.github.io"
   },
-  "country": "US"
+  "country": "US",
+  "subdomains": {
+    "rsend": {
+      "CNAME": "rsend-euw1.forge.rmta.net"
+    },
+    "send": {
+      "CNAME": "send.forge.rmta.net"
+    }
+  }
 }
