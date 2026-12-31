@@ -9,5 +9,12 @@
       "216.198.79.1"
     ]
   },
-  "country": "US"
+  "country": "US",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=sukhan.runs-at.dev,a0504926143edf285dfb"
+      ]
+    }
+  }
 }
