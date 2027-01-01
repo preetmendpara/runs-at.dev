@@ -4,6 +4,8 @@
     "github": "Wajdimassoudi"
   },
   "claimedAt": "2027-01-01T01:26:11.343Z",
-  "records": {},
+  "records": {
+    "CNAME": "zev-store.pages.dev"
+  },
   "country": "TN"
 }
