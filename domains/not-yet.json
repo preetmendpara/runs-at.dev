@@ -14,5 +14,8 @@
         "vc-domain-verify=not-yet.runs-at.dev,e5a6673a08e0e5fbde49"
       ]
     }
+  },
+  "profile": {
+    "name": "Not yet"
   }
 }
