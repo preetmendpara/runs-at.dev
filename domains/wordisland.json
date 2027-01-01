@@ -4,6 +4,8 @@
     "github": "Zackliu13"
   },
   "claimedAt": "2027-01-01T14:47:51.776Z",
-  "records": {},
+  "records": {
+    "CNAME": "zackliu13.github.io"
+  },
   "country": "SG"
 }
