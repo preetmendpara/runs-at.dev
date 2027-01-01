@@ -4,6 +4,20 @@
     "github": "EthanAlgoX"
   },
   "claimedAt": "2027-01-01T13:36:22.429Z",
-  "records": {},
-  "country": "JP"
+  "records": {
+    "CNAME": "custom-domains.chatgpt.site"
+  },
+  "country": "JP",
+  "subdomains": {
+    "_openai-site-verification": {
+      "TXT": [
+        "openai-site-verification=Nz7ndpxGTAagXMCC4eZB_xjmvc9qaWVtz7YVo_C3OgU"
+      ]
+    },
+    "_cf-custom-hostname": {
+      "TXT": [
+        "3ec37c88-def2-4c2c-999c-bf0aec58e74e"
+      ]
+    }
+  }
 }
