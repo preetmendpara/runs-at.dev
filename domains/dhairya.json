@@ -5,5 +5,12 @@
   },
   "claimedAt": "2026-12-21T06:02:15.641Z",
   "records": {},
-  "country": "IN"
+  "country": "IN",
+  "subdomains": {
+    "_vercel": {
+      "TXT": [
+        "vc-domain-verify=runs-at.dev,904b0e4c5030e7562a89"
+      ]
+    }
+  }
 }
