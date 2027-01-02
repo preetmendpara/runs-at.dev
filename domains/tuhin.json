@@ -4,6 +4,8 @@
     "github": "Tuhin-SnapD"
   },
   "claimedAt": "2027-01-02T03:56:41.233Z",
-  "records": {},
+  "records": {
+    "CNAME": "tuhin-snapd.github.io"
+  },
   "country": "US"
 }
