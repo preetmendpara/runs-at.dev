@@ -9,8 +9,11 @@
   "subdomains": {
     "_vercel": {
       "TXT": [
-        "vc-domain-verify=runs-at.dev,904b0e4c5030e7562a89"
+        "vc-domain-verify=dhairya.runs-at.dev,2645f1d8a884e7c31173"
       ]
+    },
+    "dhairya": {
+      "CNAME": "8a307084cb55d96f.vercel-dns-017.com"
     }
   }
 }
