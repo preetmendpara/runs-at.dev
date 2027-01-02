@@ -4,16 +4,15 @@
     "github": "Dhairya0707"
   },
   "claimedAt": "2026-12-21T06:02:15.641Z",
-  "records": {},
+  "records": {
+    "CNAME": "8a307084cb55d96f.vercel-dns-017.com"
+  },
   "country": "IN",
   "subdomains": {
     "_vercel": {
       "TXT": [
         "vc-domain-verify=dhairya.runs-at.dev,2645f1d8a884e7c31173"
       ]
-    },
-    "dhairya": {
-      "CNAME": "8a307084cb55d96f.vercel-dns-017.com"
     }
   }
 }
